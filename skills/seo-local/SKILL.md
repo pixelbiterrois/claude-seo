@@ -175,6 +175,7 @@ Citations declining for traditional pack rankings but **3 of top 5 AI visibility
   - Facebook business page references
 - **Apple Maps / Apple business listings** awareness: claim and maintain Apple listings; treat Apple Business unified-platform launch/rename claims as TechRadar-sourced and verify against Apple primary before asserting.
 - Bing Places awareness (powers ChatGPT, Copilot, Alexa -- recommend claiming and optimizing)
+- Business in France: US directories (Yelp, BBB) matter little; load `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-france.md` for PagesJaunes, Mappy and the French checks
 - Industry-specific directory recommendations: load `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-schema-types.md` for per-vertical citation sources
 - Data aggregator awareness: Data Axle, Foursquare, Neustar/TransUnion (recommend submission for downstream distribution)
 - Regional Search units: in the EEA, Google's aggregator and supplier units also cover local business queries since 2026-09-18; Türkiye has separate places-site features (see `seo-hreflang` section 5c); note this for businesses serving those markets
@@ -258,6 +259,7 @@ Load on-demand as needed:
 - `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-search-behavior.md`: Voice search, AI search impact on local, Local Pack structure, proximity
 - `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-schema-types.md`: LocalBusiness subtypes by industry, schema patterns, citation sources per vertical
 - `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-schema-multilocation.md`: Multi-location schema pattern, deprecated local schema
+- `${CLAUDE_PLUGIN_ROOT}/skills/seo/references/local-france.md`: French market (PagesJaunes and other citation sources, phone and address format, mentions légales, CNIL, ville + métier queries). Load for any business in France
 
 ---
 

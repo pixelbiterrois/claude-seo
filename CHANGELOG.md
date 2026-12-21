@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `skills/seo/references/local-france.md`: French local SEO reference (citation sources such as PagesJaunes, phone and address format, mentions légales and CNIL checks, ville + métier query patterns, static-site checks). `seo-local` loads it for businesses in France.
+
 ### Changed
 
 - DataForSEO cost estimates follow two announced price changes by date (UTC). From 2026-12-21
